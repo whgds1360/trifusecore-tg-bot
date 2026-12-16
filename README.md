@@ -1,9 +1,9 @@
-# 🤖 Тг бот включающий в себя:
+# Тг бот включающий в себя:
 
-- 💬 Режим ответов на вопросы;
-- 📸 Генерация изображений;
-- 🔄 Пересылка из ВКонтакте в Telegram;
-- 📧 Временная почта: Мгновенное создание одноразового почтового ящика.
+- Режим ответов на вопросы;
+- Генерация изображений;
+- Пересылка из ВКонтакте в Telegram;
+- Временная почта: Мгновенное создание одноразового почтового ящика.
 
 # Быстрый старт
 ### Докер образ можно будет скачать по ссылке:
@@ -44,12 +44,12 @@ pip install -r requirements.txt
 ## Структура проекта
 
 <pre>
-📦 trifusecore-tg-bot
+trifusecore-tg-bot
 │
-├── 🚀 main.py                         # Точка входа
-├── 📄 config.json                     # Текстовые настройки
+├── main.py                         # Точка входа
+├── config.json                     # Текстовые настройки
 │
-├── 📂 core/                           
+├── core/                           
 │   ├── database.py                    # Подключение к БД
 │   ├── keyboard_creator.py            # Клавиатуры Telegram
 │   ├── resources_manager.py           # Работа с секретами
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 │   ├── text_config_manager.py         # Загрузка конфига с текстами для сообщений
 │   └── сore.py                        # Главный класс Core
 │
-├── 📂 features/                       
+├── features/                       
 │   ├── ai_chat/                       # AI-чат
 │   │   ├── ai_manager.py              # Работа с AI API
 │   │   └── ai_router.py               # Обработка команд
@@ -79,10 +79,10 @@ pip install -r requirements.txt
 │   └── all_routers/                   # Сбор всех роутеров
 │       └── all_routers.py
 │
-├── 📂 shared/                         # Общие утилиты (вспомогательные)
+├── shared/                         # Общие утилиты (вспомогательные)
 │   └── help_func_manager.py            
 │
-└── 📂 tests/                          # Тесты (pytest)
+└── tests/                          # Тесты (pytest)
     ├── conftest.py                    # Настройки для pytest
     ├── core/                          # Тесты для core/
     │   ├── test_resources_config.py
